@@ -8,7 +8,7 @@ from prompts import SYSTEM_PROMPT, make_user_prompt, TEMPLATES
 # ---------- Env & Constants ----------
 load_dotenv()
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
-MODEL = "openai/gpt-3.5-turbo"
+MODEL = os.getenv("MODEL", "deepseek/deepseek-r1:free")
 
 # ---------- Helpers ----------
 def slugify(value: str) -> str:
